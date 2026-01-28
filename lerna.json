@@ -7,5 +7,10 @@
       "message": "chore(release): publish"
     }
   },
-  "packages": ["packages/*"]
+  "packages": [
+    "packages/*",
+    "!packages/r-editor",
+    "!packages/scala-editor",
+    "!packages/pipeline-editor"
+  ]
 }
