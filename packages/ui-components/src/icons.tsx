@@ -17,7 +17,10 @@
 import { LabIcon } from '@jupyterlab/ui-components';
 
 import clearPipelineSvg from '../style/icons/clear-pipeline.svg';
-import elyraSvg from '../style/icons/codait-piebrainlogo-jupyter-color.svg';
+/*
+ * import elyraSvg from '../style/icons/codait-piebrainlogo-jupyter-color.svg';
+ */
+import elyraSvg from '../style/icons/semibot.svg';
 import codeSnippetSvg from '../style/icons/code-snippet.svg';
 import containerSvg from '../style/icons/container.svg';
 import dragDropSvg from '../style/icons/dragdrop.svg';
