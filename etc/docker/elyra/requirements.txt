@@ -3,3 +3,7 @@
 #
 pandas
 matplotlib
+psycopg2-binary>=2.9.9
+#######Extensions
+elyra[airflow]
+elyra-python-editor-extension
